@@ -14,3 +14,6 @@ English-first locale context and explicit saved language choice, English canonic
 
 ## V7.2 — immersive fullscreen Home candidate
 Home-only collapsed rail hidden; continuous dark automotive theme; artwork uses approximately 67% of hero grid on wide screens; bounded pointer tracking with reduced-motion and touch fallback; shared image viewer, pinch support, full-size PNG/download; actual V7.1 public simulator preview; instrument-orange CTA; both SVG flags; existing author portrait and portfolio in expanded sidebar. No protected simulator or storage code changed. New artwork not yet supplied; current triptych retained. Quality Gate pending.
+
+## V8 photographic integrity — candidate
+Quest 02: constrain the intrinsic image absolutely inside the shared stage so a vertical image cannot expand a grid track. Existing zoom, pan, keyboard, download, fullscreen and pinch are retained. New desktop/mobile browser tests assert image bounds at 100%, aspect ratio and zoom reset for actual real photos and Home art. Quest 01 original ZIP recovered privately; regeneration and catalog compatibility tracked separately. No geometry or persisted state changes in this commit.
