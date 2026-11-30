@@ -1,6 +1,9 @@
 # Vectra Virtual Lab — V1 (desenvolvimento)
+
+**[Acessar Vectra Virtual Lab](https://leonardocamargorossato.github.io/VectraAutomation/)**
+
 Laboratório virtual independente para Chevrolet Vectra CD 2.2 2000.
-Não publicado. A geometria inicial é um sedã esquemático original, não um Vectra fiel. Importe GLB autorizado para trabalhar com o modelo real.
+A geometria inicial é um sedã esquemático original, não um Vectra fiel. Importe GLB autorizado para trabalhar com o modelo real.
 
 ## Executar
 ```sh
