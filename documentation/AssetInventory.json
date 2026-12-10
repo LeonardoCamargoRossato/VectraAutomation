@@ -175,6 +175,181 @@
       "usage": [
         "shared"
       ]
+    },
+    {
+      "id": "app-icon-0",
+      "asset_id": "app-icon-0",
+      "description": "Browser favicon and mobile home-screen shortcut",
+      "path": "code/public/assets/branding/app-icon/Icon32V1.png",
+      "source": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "original": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "sha256": "4cf70dc171e82561986616a0524e35be43d33ff3d02ee863af74b10a09e0c72c",
+      "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+      "approval": "Implementation and publication requested by owner; visual acceptance pending",
+      "rights": "Existing original project artwork",
+      "access": "public",
+      "page": "shared browser identity",
+      "pages": [],
+      "references": [
+        "code/index.html",
+        "code/public/App.webmanifest"
+      ],
+      "usage": [
+        "favicon",
+        "home-screen shortcut"
+      ],
+      "mapping_exception": "Browser and OS identity is shared and has no content route.",
+      "gitBlobSha": "20a2dd27366fe5eb0d4cb69075589244c7de1cac"
+    },
+    {
+      "id": "app-icon-1",
+      "asset_id": "app-icon-1",
+      "description": "Browser favicon and mobile home-screen shortcut",
+      "path": "code/public/assets/branding/app-icon/Icon48V1.png",
+      "source": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "original": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "sha256": "844e4cdbc32c8f7df41ff6d717e3caee44df689a91ff2291c5bc3968de22f5bb",
+      "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+      "approval": "Implementation and publication requested by owner; visual acceptance pending",
+      "rights": "Existing original project artwork",
+      "access": "public",
+      "page": "shared browser identity",
+      "pages": [],
+      "references": [
+        "code/index.html",
+        "code/public/App.webmanifest"
+      ],
+      "usage": [
+        "favicon",
+        "home-screen shortcut"
+      ],
+      "mapping_exception": "Browser and OS identity is shared and has no content route.",
+      "gitBlobSha": "d0a0288e0f2a118f6ea2c09845372d118cdd253b"
+    },
+    {
+      "id": "app-icon-2",
+      "asset_id": "app-icon-2",
+      "description": "Browser favicon and mobile home-screen shortcut",
+      "path": "code/public/assets/branding/app-icon/Icon180V1.png",
+      "source": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "original": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "sha256": "eb90caab7ca78c4a391d44021e2ed0d8139a2ce913cb36a347e904f1d5a81623",
+      "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+      "approval": "Implementation and publication requested by owner; visual acceptance pending",
+      "rights": "Existing original project artwork",
+      "access": "public",
+      "page": "shared browser identity",
+      "pages": [],
+      "references": [
+        "code/index.html",
+        "code/public/App.webmanifest"
+      ],
+      "usage": [
+        "favicon",
+        "home-screen shortcut"
+      ],
+      "mapping_exception": "Browser and OS identity is shared and has no content route.",
+      "gitBlobSha": "013d7693d815caa6c88f921046388979a7e50a17"
+    },
+    {
+      "id": "app-icon-3",
+      "asset_id": "app-icon-3",
+      "description": "Browser favicon and mobile home-screen shortcut",
+      "path": "code/public/assets/branding/app-icon/Icon192V1.png",
+      "source": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "original": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "sha256": "f11d33e720d8ee59ce69bf17fba7249985adba6e40f66a4690b13ff7d6111d99",
+      "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+      "approval": "Implementation and publication requested by owner; visual acceptance pending",
+      "rights": "Existing original project artwork",
+      "access": "public",
+      "page": "shared browser identity",
+      "pages": [],
+      "references": [
+        "code/index.html",
+        "code/public/App.webmanifest"
+      ],
+      "usage": [
+        "favicon",
+        "home-screen shortcut"
+      ],
+      "mapping_exception": "Browser and OS identity is shared and has no content route.",
+      "gitBlobSha": "21766cd558f56b3d6e09252bfa84a7179eecdcac"
+    },
+    {
+      "id": "app-icon-4",
+      "asset_id": "app-icon-4",
+      "description": "Browser favicon and mobile home-screen shortcut",
+      "path": "code/public/assets/branding/app-icon/Icon512V1.png",
+      "source": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "original": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "sha256": "5ee12f78365814d79de120232087d75d2a51fa5cd30c8aa0d5591d95a7524ead",
+      "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+      "approval": "Implementation and publication requested by owner; visual acceptance pending",
+      "rights": "Existing original project artwork",
+      "access": "public",
+      "page": "shared browser identity",
+      "pages": [],
+      "references": [
+        "code/index.html",
+        "code/public/App.webmanifest"
+      ],
+      "usage": [
+        "favicon",
+        "home-screen shortcut"
+      ],
+      "mapping_exception": "Browser and OS identity is shared and has no content route.",
+      "gitBlobSha": "3fab1ec6ad29bd643aabfd4f1cc9205b015e420d"
+    },
+    {
+      "id": "app-icon-5",
+      "asset_id": "app-icon-5",
+      "description": "Browser favicon and mobile home-screen shortcut",
+      "path": "code/public/assets/branding/app-icon/IconMaskable512V1.png",
+      "source": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "original": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "sha256": "03baa1f599b3bfa133527697775cee9b918833ce7b3d83da8280db84a8ac0ae4",
+      "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+      "approval": "Implementation and publication requested by owner; visual acceptance pending",
+      "rights": "Existing original project artwork",
+      "access": "public",
+      "page": "shared browser identity",
+      "pages": [],
+      "references": [
+        "code/index.html",
+        "code/public/App.webmanifest"
+      ],
+      "usage": [
+        "favicon",
+        "home-screen shortcut"
+      ],
+      "mapping_exception": "Browser and OS identity is shared and has no content route.",
+      "gitBlobSha": "6102a02b9e0373ae067ac4b500f9463154a0f8cc"
+    },
+    {
+      "id": "app-icon-6",
+      "asset_id": "app-icon-6",
+      "description": "Browser favicon and mobile home-screen shortcut",
+      "path": "code/public/assets/branding/app-icon/FaviconV1.ico",
+      "source": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "original": "code/public/assets/top-menu/shared/branding/svg/VectraMark.svg",
+      "sha256": "de61d5bfcd9e44c3c4f10c7520c16029f1decc1f019322498192c2b0e0332145",
+      "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+      "approval": "Implementation and publication requested by owner; visual acceptance pending",
+      "rights": "Existing original project artwork",
+      "access": "public",
+      "page": "shared browser identity",
+      "pages": [],
+      "references": [
+        "code/index.html",
+        "code/public/App.webmanifest"
+      ],
+      "usage": [
+        "favicon",
+        "home-screen shortcut"
+      ],
+      "mapping_exception": "Browser and OS identity is shared and has no content route.",
+      "gitBlobSha": "d9790a4b63850c9a22ed6e27976ce2211d2939e1"
     }
   ]
 }
