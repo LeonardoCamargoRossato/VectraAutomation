@@ -15,3 +15,8 @@ npm run build
 ```
 Abrir http://localhost:5173/VectraAutomation/ . Node 22 recomendado.
 Ver documentação em documentation/. Inventário Google privado: conexão por OAuth em memória, configuração local pelo operador. Não inserir credenciais no Git.
+
+
+## LCR Framework MIN-03
+
+The starter documentation includes the Home/Start viewport-fit rule and its acceptance checklist: `documentation/framework/Min03CoverViewportFit.md` and `documentation/framework/Min03CoverViewportFit001.md`. This repository records the standard; consuming applications must validate their own Home implementation.
