@@ -19,4 +19,4 @@ Ver documentação em documentation/. Inventário Google privado: conexão por O
 
 ## LCR Framework MIN-03
 
-The starter documentation includes the Home/Start viewport-fit rule and its acceptance checklist: `documentation/framework/MIN-03-COVER-VIEWPORT-FIT.md` and `documentation/framework/MIN03-COVER-VIEWPORT-FIT-001.md`. This repository records the standard; consuming applications must validate their own Home implementation.
+The starter documentation includes the Home/Start viewport-fit rule and its acceptance checklist: `documentation/framework/Min03CoverViewportFit.md` and `documentation/framework/Min03CoverViewportFit001.md`. This repository records the standard; consuming applications must validate their own Home implementation.
